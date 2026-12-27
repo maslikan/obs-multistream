@@ -13,7 +13,7 @@ Expand-Archive -Path $zip -DestinationPath $extract -Force
 $exe = Get-ChildItem $extract -Filter "mediamtx.exe" -Recurse | Select-Object -First 1
 if (!$exe) { throw "mediamtx.exe tidak ditemukan dalam paket." }
 Copy-Item $exe.FullName (Join-Path $root "mediamtx.exe") -Force
-Write-Host "MediaMTX installiert: $($release.tag_name)"
+Write-Host "MediaMTX terpasang: $($release.tag_name)"
 if (!(Get-Command ffmpeg -ErrorAction SilentlyContinue)) {
     Write-Host ""
     Write-Host "FFmpeg belum terdeteksi."
