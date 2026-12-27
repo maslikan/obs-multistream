@@ -1,0 +1,7 @@
+.env
+*.log
+*.pid
+tools/
+mediamtx.exe
+ffmpeg.exe
+ffprobe.exe
